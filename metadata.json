@@ -1,0 +1,6 @@
+{
+  "name": "АФГАН 85: ПЕРЕВАЛ",
+  "description": "3D тактический шутер от первого лица в сеттинге Афганской войны 1980-х годов на Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
